@@ -34,3 +34,8 @@ Push this repository to GitHub, then create a Render Blueprint from the reposito
 - `GET /api/events/<id>/registrations`
 
 The current API does not implement authentication. Configure Supabase Row Level Security and policies to match this access model before using real user data.
+
+
+## Frontend
+
+The React application lives in [frontend/README.md](frontend/README.md). It uses the Flask API at the configured Render URL. Deploy the updated backend and run the one-time SQL functions in `backend/capacity_functions.sql` before enabling registration mutations.
